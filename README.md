@@ -1,4 +1,28 @@
-# AI Coding CLI Crash Courses
+---
+layout: default
+title: "AI Cheat Sheets"
+track: "Start here"
+permalink: /
+---
+# AI Cheat Sheets
+
+<!-- ai-engineering-index:start -->
+## AI engineering interview preparation
+
+[Start the AI Systems Interview Playbook](AI-SYSTEMS-INTERVIEW-PLAYBOOK.md) for an end-to-end study path from ML foundations to secure production AI systems.
+
+| Track | Topics | Practice |
+| --- | --- | --- |
+| [ML and training](AI-ML-TRAINING.md) | Fundamentals, transformers, adaptation, distributed training | Loss, memory and training design |
+| [Inference and serving](AI-INFERENCE.md) | GPU memory, batching, KV cache, routing, latency | Local LLM benchmark and capacity planning |
+| [RAG and agents](AI-RAG-AGENTS.md) | BM25, HNSW, skills, MCP, policy enforcement | Secure retrieval and tool design |
+| [Production and evaluation](AI-PRODUCTION.md) | MLOps, data, edge AI, safety and evaluation | Quality and reliability gates |
+| [Project and mock interviews](AI-PROJECT-LAB.md) | Local LLM, OpenShell, hybrid RAG | Ten-session implementation roadmap |
+
+[Documentation and diagram style](STYLE-GUIDE.md) · [Reusable architecture-diagrams skill](examples/architecture-diagrams/SKILL.md)
+
+## AI coding CLI crash courses
+<!-- ai-engineering-index:end -->
 
 Learn Codex CLI, Claude Code, or Google Antigravity CLI in about 40 minutes per track. All three courses use the same small shell-script exercise, so you can compare the workflows with separate practice repositories.
 

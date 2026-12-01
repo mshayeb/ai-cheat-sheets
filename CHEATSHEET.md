@@ -1,4 +1,12 @@
+---
+layout: default
+title: "Codex CLI Cheat Sheet"
+track: "Coding agent quick reference"
+permalink: /CHEATSHEET.html
+---
 # Codex CLI Cheat Sheet
+
+[Home](README.md) · [AI Systems Interview Playbook](AI-SYSTEMS-INTERVIEW-PLAYBOOK.md) · [Style guide](STYLE-GUIDE.md)
 
 [Course index](README.md) · **[Codex course](CODEX.md)** · [Claude Code cheat sheet](CLAUDE-CHEATSHEET.md) · [Antigravity cheat sheet](ANTIGRAVITY-CHEATSHEET.md)
 

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="{{ '/' | relative_url }}">AI <span>Cheat Sheets</span></a><span class="topnote">ENGINEERING FIELD GUIDE</span><a class="github" href="https://github.com/mshayeb/ai-cheat-sheets">GitHub ↗</a></header>
+<div class="shell">
+  <aside class="sidebar" aria-label="Site navigation">
+    <label for="nav-filter">Find a guide</label><input type="search" id="nav-filter" placeholder="Search guide titles…" autocomplete="off">
+    <nav id="site-nav">
+    {% for group in site.data.navigation %}
+      <section><h2>{{ group.title | escape }}</h2><ul>
+      {% for item in group.pages %}<li><a href="{{ item.url | relative_url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>{% endfor %}
+      </ul></section>
+    {% endfor %}
+    </nav>
+  </aside>
+  <main id="main" class="article" tabindex="-1">
+    <div class="eyebrow">{{ page.track | default: 'AI engineering' | escape }}</div>
+    {{ content }}
+    <footer class="article-footer"><a href="{{ '/' | relative_url }}">← All guides</a><a href="#main">Back to top ↑</a></footer>
+  </main>
+  <aside class="outline" aria-label="Page outline"><h2>On this page</h2><nav id="toc"></nav></aside>
+</div>
+<script>
+(() => {
+ const filter = document.getElementById('nav-filter');
+ filter.addEventListener('input', () => {
+   const q = filter.value.trim().toLowerCase();
+   document.querySelectorAll('#site-nav section').forEach(s => {
+     s.querySelectorAll('li').forEach(li => li.hidden = !li.textContent.toLowerCase().includes(q));
+     s.hidden = [...s.querySelectorAll('li')].every(li => li.hidden);
+   });
+ });
+ const toc=document.getElementById('toc');
+ document.querySelectorAll('main h2[id], main h3[id]').forEach(h=>{
+   const a=document.createElement('a');a.href='#'+encodeURIComponent(h.id);a.textContent=h.textContent;a.className=h.tagName==='H3'?'sub':'';toc.append(a);
+ });
+ document.querySelectorAll('main table').forEach(t=>{const d=document.createElement('div');d.className='table-scroll';d.setAttribute('tabindex','0');d.setAttribute('role','region');d.setAttribute('aria-label','Scrollable table');t.before(d);d.append(t);});
+})();
+</script>
+<script type="module">
+try {
+ const blocks=[...document.querySelectorAll('pre code.language-mermaid')];
+ if(blocks.length){
+  const {default:mermaid}=await import('https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.esm.min.mjs');
+  mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:'base',themeVariables:{primaryColor:'#e6effc',primaryTextColor:'#142640',primaryBorderColor:'#5576a3',lineColor:'#64748b',secondaryColor:'#e4f5ef',tertiaryColor:'#fff2d8',fontFamily:'system-ui, sans-serif'},flowchart:{htmlLabels:false,curve:'linear'}});
+  for(let i=0;i<blocks.length;i++){
+   const code=blocks[i], pre=code.closest('pre');
+   try {const {svg}=await mermaid.render('diagram-'+i,code.textContent);const figure=document.createElement('figure');figure.className='diagram';figure.innerHTML=svg;figure.setAttribute('aria-label','Architecture diagram; source available below');const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='Diagram source';details.append(summary);pre.before(figure,details);details.append(pre);}catch(e){console.warn('Diagram left as source',e);}
+  }
+ }
+}catch(e){console.warn('Mermaid unavailable; displaying diagram source',e);}
+</script>
+</body></html>

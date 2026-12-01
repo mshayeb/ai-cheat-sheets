@@ -1,4 +1,12 @@
+---
+layout: default
+title: "Google Antigravity CLI Cheat Sheet"
+track: "Coding agent quick reference"
+permalink: /ANTIGRAVITY-CHEATSHEET.html
+---
 # Google Antigravity CLI Cheat Sheet
+
+[Home](README.md) · [AI Systems Interview Playbook](AI-SYSTEMS-INTERVIEW-PLAYBOOK.md) · [Style guide](STYLE-GUIDE.md)
 
 [Course index](README.md) · **[Antigravity course](ANTIGRAVITY.md)** · [Codex cheat sheet](CHEATSHEET.md) · [Claude Code cheat sheet](CLAUDE-CHEATSHEET.md)
 

@@ -1,4 +1,12 @@
+---
+layout: default
+title: "Google Antigravity CLI Crash Course"
+track: "Coding agent courses"
+permalink: /ANTIGRAVITY.html
+---
 # Google Antigravity CLI Crash Course
+
+[Home](README.md) · [AI Systems Interview Playbook](AI-SYSTEMS-INTERVIEW-PLAYBOOK.md) · [Style guide](STYLE-GUIDE.md)
 
 [Course index](README.md) · **[Google Antigravity CLI cheat sheet](ANTIGRAVITY-CHEATSHEET.md)** · [Codex course](CODEX.md) · [Claude Code course](CLAUDE-CODE.md)
 

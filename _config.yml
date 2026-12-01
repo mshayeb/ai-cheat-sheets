@@ -1,0 +1,15 @@
+title: AI Cheat Sheets
+description: AI engineering, system design, and coding-agent labs
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - apply_update.py
+  - validate_docs.py
+  - UPDATE-INSTRUCTIONS.md
+  - Gemfile
+  - Gemfile.lock
+  - .agents

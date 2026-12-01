@@ -1,4 +1,12 @@
+---
+layout: default
+title: "Claude Code Crash Course"
+track: "Coding agent courses"
+permalink: /CLAUDE-CODE.html
+---
 # Claude Code Crash Course
+
+[Home](README.md) · [AI Systems Interview Playbook](AI-SYSTEMS-INTERVIEW-PLAYBOOK.md) · [Style guide](STYLE-GUIDE.md)
 
 [Course index](README.md) · **[Claude Code cheat sheet](CLAUDE-CHEATSHEET.md)** · [Codex course](CODEX.md) · [Antigravity course](ANTIGRAVITY.md)
 

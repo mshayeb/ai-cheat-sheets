@@ -1,0 +1,36 @@
+- title: Start here
+  pages:
+    - title: Home
+      url: /
+- title: AI engineering
+  pages:
+    - title: Interview playbook
+      url: /AI-SYSTEMS-INTERVIEW-PLAYBOOK.html
+    - title: ML and training
+      url: /AI-ML-TRAINING.html
+    - title: Inference and distributed serving
+      url: /AI-INFERENCE.html
+    - title: Retrieval and agents
+      url: /AI-RAG-AGENTS.html
+    - title: Production, safety and evaluation
+      url: /AI-PRODUCTION.html
+    - title: Practical project and mock interviews
+      url: /AI-PROJECT-LAB.html
+- title: Coding agent courses
+  pages:
+    - title: Codex course
+      url: /CODEX.html
+    - title: Codex cheat sheet
+      url: /CHEATSHEET.html
+    - title: Claude Code course
+      url: /CLAUDE-CODE.html
+    - title: Claude Code cheat sheet
+      url: /CLAUDE-CHEATSHEET.html
+    - title: Antigravity course
+      url: /ANTIGRAVITY.html
+    - title: Antigravity cheat sheet
+      url: /ANTIGRAVITY-CHEATSHEET.html
+- title: Authoring
+  pages:
+    - title: Documentation and diagram style
+      url: /STYLE-GUIDE.html

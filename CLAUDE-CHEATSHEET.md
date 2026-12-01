@@ -1,4 +1,12 @@
+---
+layout: default
+title: "Claude Code Cheat Sheet"
+track: "Coding agent quick reference"
+permalink: /CLAUDE-CHEATSHEET.html
+---
 # Claude Code Cheat Sheet
+
+[Home](README.md) · [AI Systems Interview Playbook](AI-SYSTEMS-INTERVIEW-PLAYBOOK.md) · [Style guide](STYLE-GUIDE.md)
 
 [Course index](README.md) · **[Claude Code course](CLAUDE-CODE.md)** · [Codex cheat sheet](CHEATSHEET.md) · [Antigravity cheat sheet](ANTIGRAVITY-CHEATSHEET.md)
 
